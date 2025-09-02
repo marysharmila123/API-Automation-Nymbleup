@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="26" passed="26" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-01T23:44:32 IST" name="Default suite" finished-at="2025-09-01T23:45:44 IST" duration-ms="71482">
+    <groups>
+    </groups>
+    <test started-at="2025-09-01T23:44:32 IST" name="Default test" finished-at="2025-09-01T23:45:44 IST" duration-ms="71482">
+      <class name="Project_tasks.Admin_ProjectandTasks">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:32 IST" name="setupReport" finished-at="2025-09-01T23:44:33 IST" duration-ms="325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method signature="getCompanydetailsinDashboard()[pri:1, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:33 IST" name="getCompanydetailsinDashboard" finished-at="2025-09-01T23:44:37 IST" duration-ms="4353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCompanydetailsinDashboard -->
+        <test-method signature="getdesignationdetailsinDashboard()[pri:2, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:37 IST" name="getdesignationdetailsinDashboard" finished-at="2025-09-01T23:44:37 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getdesignationdetailsinDashboard -->
+        <test-method signature="getprojectlistinDashboard()[pri:3, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:37 IST" name="getprojectlistinDashboard" finished-at="2025-09-01T23:44:40 IST" duration-ms="3079" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getprojectlistinDashboard -->
+        <test-method signature="getLocationdetailsinDashboard()[pri:4, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:40 IST" name="getLocationdetailsinDashboard" finished-at="2025-09-01T23:44:41 IST" duration-ms="853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getLocationdetailsinDashboard -->
+        <test-method signature="DownloadReport()[pri:5, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:41 IST" name="DownloadReport" finished-at="2025-09-01T23:44:41 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DownloadReport -->
+        <test-method signature="getDownloadCompliantReport()[pri:6, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:41 IST" name="getDownloadCompliantReport" finished-at="2025-09-01T23:44:42 IST" duration-ms="543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getDownloadCompliantReport -->
+        <test-method signature="getdesignationlistinPT()[pri:7, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:42 IST" name="getdesignationlistinPT" finished-at="2025-09-01T23:44:42 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getdesignationlistinPT -->
+        <test-method signature="getLocationdetailsinPT()[pri:8, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:42 IST" name="getLocationdetailsinPT" finished-at="2025-09-01T23:44:43 IST" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getLocationdetailsinPT -->
+        <test-method signature="Postprojectlist()[pri:9, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:43 IST" name="Postprojectlist" finished-at="2025-09-01T23:44:44 IST" duration-ms="1166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Postprojectlist -->
+        <test-method signature="getAnytimeprojectlist()[pri:10, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:44 IST" name="getAnytimeprojectlist" finished-at="2025-09-01T23:44:44 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAnytimeprojectlist -->
+        <test-method signature="getManagetablist()[pri:11, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:44 IST" name="getManagetablist" finished-at="2025-09-01T23:44:57 IST" duration-ms="13015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getManagetablist -->
+        <test-method signature="getManage_CreateProject_Categorylist()[pri:12, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:57 IST" name="getManage_CreateProject_Categorylist" finished-at="2025-09-01T23:44:57 IST" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getManage_CreateProject_Categorylist -->
+        <test-method signature="getManage_CreateProject_OuletList()[pri:13, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:57 IST" name="getManage_CreateProject_OuletList" finished-at="2025-09-01T23:44:58 IST" duration-ms="624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getManage_CreateProject_OuletList -->
+        <test-method signature="getManage_CreateProject_designationlist()[pri:14, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:58 IST" name="getManage_CreateProject_designationlist" finished-at="2025-09-01T23:44:58 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getManage_CreateProject_designationlist -->
+        <test-method signature="getManage_CreateProject_Category_formlist()[pri:15, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:58 IST" name="getManage_CreateProject_Category_formlist" finished-at="2025-09-01T23:44:58 IST" duration-ms="176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getManage_CreateProject_Category_formlist -->
+        <test-method signature="Postproject()[pri:16, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:58 IST" name="Postproject" finished-at="2025-09-01T23:44:59 IST" duration-ms="277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Postproject -->
+        <test-method signature="Postuserprojectcompletionfromadmin()[pri:20, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:59 IST" name="Postuserprojectcompletionfromadmin" finished-at="2025-09-01T23:44:59 IST" duration-ms="140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Postuserprojectcompletionfromadmin -->
+        <test-method signature="login()[pri:21, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:59 IST" name="login" finished-at="2025-09-01T23:44:59 IST" duration-ms="250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="CompanyDetails()[pri:22, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:59 IST" name="CompanyDetails" finished-at="2025-09-01T23:44:59 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CompanyDetails -->
+        <test-method signature="UserProjectlist()[pri:23, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:44:59 IST" name="UserProjectlist" finished-at="2025-09-01T23:45:00 IST" duration-ms="1154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UserProjectlist -->
+        <test-method signature="UserProjectformlist()[pri:24, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:45:00 IST" name="UserProjectformlist" finished-at="2025-09-01T23:45:00 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UserProjectformlist -->
+        <test-method signature="UserProjectformquestionlist()[pri:25, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:45:00 IST" name="UserProjectformquestionlist" finished-at="2025-09-01T23:45:01 IST" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- UserProjectformquestionlist -->
+        <test-method signature="Getusercurrentlocation()[pri:26, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:45:01 IST" name="Getusercurrentlocation" finished-at="2025-09-01T23:45:02 IST" duration-ms="1321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Getusercurrentlocation -->
+        <test-method signature="ImageUpload()[pri:27, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:45:02 IST" name="ImageUpload" finished-at="2025-09-01T23:45:03 IST" duration-ms="994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ImageUpload -->
+        <test-method signature="ActionImageUpload()[pri:28, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:45:03 IST" name="ActionImageUpload" finished-at="2025-09-01T23:45:04 IST" duration-ms="804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ActionImageUpload -->
+        <test-method signature="ActionCreation()[pri:29, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:45:04 IST" name="ActionCreation" finished-at="2025-09-01T23:45:04 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ActionCreation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Project_tasks.Admin_ProjectandTasks@4c163e3]" started-at="2025-09-01T23:45:04 IST" name="tearDown" finished-at="2025-09-01T23:45:44 IST" duration-ms="39250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Project_tasks.Admin_ProjectandTasks -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
